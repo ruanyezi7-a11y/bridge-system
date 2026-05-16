@@ -1,0 +1,4 @@
+interface:
+  display_name: "dbskill Critic"
+  short_description: "Critique and improve X content."
+  default_prompt: "Review today's generated X content and improve weak drafts."

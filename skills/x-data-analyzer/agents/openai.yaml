@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Data Analyzer"
+  short_description: "Analyze X Posts CSV data."
+  default_prompt: "Analyze recent X Posts CSV data and identify useful signals."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Battle Bridge"
+  short_description: "Coordinate the full X content workflow."
+  default_prompt: "Run the daily X content bridge from passport, Posts data, trends, generation, critique, and review."

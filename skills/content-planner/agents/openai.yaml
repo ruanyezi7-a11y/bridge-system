@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Planner"
+  short_description: "Plan the daily X content mix."
+  default_prompt: "Create today's content strategy from passport, data, and trends."

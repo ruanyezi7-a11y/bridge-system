@@ -1,0 +1,4 @@
+interface:
+  display_name: "Account Passport"
+  short_description: "Manage reusable account memory."
+  default_prompt: "Read and update the X account passport for today's content workflow."

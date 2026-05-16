@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Writer"
+  short_description: "Write performance memory back."
+  default_prompt: "Review new X data and propose passport updates."

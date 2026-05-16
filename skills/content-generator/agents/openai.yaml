@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Generator"
+  short_description: "Generate daily X content package."
+  default_prompt: "Generate 10 short posts, replies, and a long-form outline for today."

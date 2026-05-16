@@ -1,0 +1,10 @@
+passport.txt
+data/latest_x.csv
+data/*.csv
+output/
+trends/auto_topics_*.txt
+trends/memes/
+__pycache__/
+*.pyc
+.env
+setup_deepseek.bat

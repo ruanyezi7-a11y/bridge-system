@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trend Scout"
+  short_description: "Find usable content trends."
+  default_prompt: "Find and classify trends that fit the account today."
